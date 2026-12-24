@@ -163,15 +163,19 @@ window.SITE_CONFIG = {
       dossierSections: [
         {
           label: "PROFESSIONAL EXPERIENCE",
-          layout: "two-col",
+          layout: "list",
           items: [
             {
-              primary: "Former Head of Marketing",
-              secondary: "AGBA / Convoy Financial Services",
+              primary: "Digital Banking & Wealth Management",
+              secondary: "Currently in the banking industry",
             },
             {
-              primary: "Former Digital Marketing Lead",
-              secondary: "HKT (Tap & Go), 3HK and SmarTone",
+              primary: "Marketing & Communications Leadership",
+              secondary: "Formerly at AGBA / Convoy Financial Services",
+            },
+            {
+              primary: "Digital Marketing Leadership",
+              secondary: "Formerly at HKT (Tap & Go), 3HK and SmarTone",
             },
           ],
         },
@@ -181,7 +185,7 @@ window.SITE_CONFIG = {
           items: [
             {
               primary: "Master of Business Administration (MBA)",
-              secondary: "Warwick Business School",
+              secondary: "Warwick Business School, University of Warwick",
             },
             {
               primary: "Master of Arts in Psychology (MA)",
