@@ -1,0 +1,194 @@
+{
+  "seo": {
+    "title": "療癒攝影香港 — 免費工作坊與引導攝影散步（治療式攝影）| Corum Chu",
+    "description": "認識香港療癒攝影（治療式攝影 / Therapeutic Photography）：由香港中文大學心理學碩士、英國牛津大學進修導師 Corum Chu 義務推廣，透過覺察、投射與敘事三步曲舒緩壓力與自我探索，歡迎學校、NGO 及社區團體預約免費工作坊。",
+    "ogTitle": "療癒攝影香港 — 免費工作坊與引導攝影散步 | Corum Chu",
+    "ogDescription": "重要的不是照片有多美，而是它幫助我們看見什麼。英國牛津大學進修、香港全免費公益療癒攝影工作坊與引導攝影散步。",
+    "ogImage": "photos/workshop-hkust.jpg",
+    "serviceName": "香港免費療癒攝影工作坊與引導攝影散步（治療式攝影）",
+    "serviceDescription": "由 Corum Chu 於香港全免費義務舉辦的療癒攝影（又稱治療式攝影 / Therapeutic Photography）工作坊及引導攝影散步，結合覺察、投射與敘事三步曲，適合學校、NGO、社福機構與社區團體，無需攝影基礎或專業器材。"
+  },
+  "hero": {
+    "eyebrow": "公益義務推廣 · 香港",
+    "title": "療癒攝影",
+    "subtitleEn": "Therapeutic Photography",
+    "quote": "「重要的不是照片有多美，而是它幫助我們看見什麼。」",
+    "body": "療癒攝影（又稱治療式攝影）邀請我們放慢腳步，回到當下，重新連結自己與身邊的世界。我們並不追求完美構圖，而是以鏡頭作為正念覺察、情緒舒緩與自我探索的媒介——無需任何攝影基礎或專業器材。\n\n結合心理學背景與對攝影的熱愛，我遠赴英國牛津大學（University of Oxford）進修療癒攝影。回港後，我一直以全免費義務形式舉辦工作坊及引導攝影散步，與學校、大學、NGO 及不同社區團體分享這項溫柔的練習。",
+    "primaryCtaLabel": "電郵預約：contact@corumchu.com",
+    "secondaryCtaLabel": "工作坊詳情 ↓",
+    "photo": "photos/tp-hero-grassland.jpg",
+    "photoAlt": "蒙古藍天白雲草原上孩童靜靜走向牛群的背影 — Corum Chu 旅行攝影作品",
+    "photoCaption": "蒙古 · 開闊天空，慢下來的步調。 · 攝影：Corum Chu"
+  },
+  "practice": {
+    "eyebrow": "01 · 核心概念",
+    "heading": "甚麼是療癒攝影？",
+    "intro": "療癒攝影由兩個核心部分組成——拍攝與反思。每一次按下快門，都在把外在吸引我們的光影，與內在真實的情緒和價值觀連結起來。",
+    "definitionQuote": "「利用攝影活動、影像創作與影像對話，促進個人自我了解、自我照顧與社會連結的創意實踐。」",
+    "definitionSource": "— 英國牛津大學（University of Oxford）",
+    "compareHeading": "攝影治療（Phototherapy） vs 療癒攝影（Therapeutic Photography）",
+    "compareIntro": "加拿大心理學家 Judy Weiser 提出明確分野，既維護臨床專業倫理，亦讓療癒攝影成為人人皆可在日常生活中實踐的自我照顧工具。",
+    "colDimension": "比較項目",
+    "colPhototherapy": "攝影治療（Phototherapy）",
+    "colTherapeutic": "療癒攝影（Therapeutic Photography）",
+    "compareRows": [
+      {
+        "dimension": "帶領者",
+        "phototherapy": "臨床心理學家、藝術治療師",
+        "therapeutic": "任何人皆可自主練習或參與引導工作坊"
+      },
+      {
+        "dimension": "主要目的",
+        "phototherapy": "處理創傷、情緒釋放與心理復元",
+        "therapeutic": "自我覺察、情緒表達、減壓與個人成長"
+      },
+      {
+        "dimension": "進行地點",
+        "phototherapy": "臨床治療室、專業輔導室",
+        "therapeutic": "日常生活、學校教育、社區藝術與工作坊"
+      },
+      {
+        "dimension": "進行方式",
+        "phototherapy": "較具指導性、以心理動力學為基礎（多為一對一）",
+        "therapeutic": "更具彈性、由參與者主導的開放式拍攝、散步與反思"
+      }
+    ],
+    "tableNote": "參考文獻：Dr. Graham Wilson《The Essentials of Therapeutic Photography: A Practitioner's Guide》。本工作坊屬身心健康與正念自我探索練習，並非臨床心理治療。"
+  },
+  "framework": {
+    "eyebrow": "02 · 實踐脈絡",
+    "heading": "療癒攝影三步曲",
+    "intro": "你不需要完全掌握所有攝影技巧——構圖、焦點與光線只是賦予照片意義的工具；真正重要的，是拍攝時的專注與真誠。",
+    "steps": [
+      {
+        "num": "STEP 01",
+        "title": "覺察",
+        "subtitle": "Awareness",
+        "description": "讓自己慢下來，重新喚起對自身情緒、身體感受、呼吸與周遭光影的注意。放下尋找「好相位」的執著，單純留心自然吸引自己的細節。"
+      },
+      {
+        "num": "STEP 02",
+        "title": "投射",
+        "subtitle": "Projection",
+        "description": "人類會自然把內在情感、價值觀與經歷投射到外在影像之中。透過鏡頭回應內心感受，把一時難以言說的心理狀態轉化為具體畫面。"
+      },
+      {
+        "num": "STEP 03",
+        "title": "敘事",
+        "subtitle": "Narration",
+        "description": "透過重溫相片、講述與反思，把零散的情緒與片段整合成屬於自己的個人故事，在傾聽與被傾聽之間重新認識自己。"
+      }
+    ]
+  },
+  "interlude": {
+    "photo": "photos/tp-interlude-railway.jpg",
+    "photoAlt": "台灣翠綠山景與靜謐鐵道上旅人緩步走過 — Corum Chu 旅行攝影作品",
+    "photoCaption": "台灣 · 放慢腳步，留心光影、寧靜與片刻之間的留白。 · 攝影：Corum Chu"
+  },
+  "ethos": {
+    "eyebrow": "03 · 工作坊氛圍",
+    "heading": "無評價的安全空間",
+    "intro": "每場工作坊均包含輕鬆暖身、簡單視覺工具介紹、引導式攝影散步（PhotoWalk）及反思交流，並以四個共同原則守護每位參加者：",
+    "principles": [
+      {
+        "title": "重過程，輕結果",
+        "description": "這不是攝影比賽。放下對構圖與光線的執著，專注感受：「是甚麼令我在這一刻按下快門？」"
+      },
+      {
+        "title": "無評價的安全空間",
+        "description": "分享環節絕不評論相片的美學技術，我們只專心聆聽與陪伴影像背後的故事、情感與意義。"
+      },
+      {
+        "title": "尊重界線與隱私",
+        "description": "尊重彼此的個人空間與沉思時刻；若想拍攝他人，必先徵得同意，讓所有人安心投入。"
+      },
+      {
+        "title": "允許所有情緒發生",
+        "description": "平靜、喜悅、疲憊、焦慮或疑惑皆被接納，鼓勵每位參加者溫柔擁抱當下真實的自己。"
+      }
+    ]
+  },
+  "workshop": {
+    "eyebrow": "04 · 公益工作坊",
+    "heading": "歡迎學校、NGO 與社區免費合辦",
+    "intro": "我相信攝影帶來的療癒力量應屬於每一個人。如貴校、大學、非牟利機構或社區團體希望舉辦療癒攝影工作坊或引導攝影散步，我非常樂意義務抽出時間與大家分享。",
+    "ctaLabel": "電郵查詢：contact@corumchu.com",
+    "details": [
+      {
+        "key": "建議時長",
+        "value": "一般約 3 小時（可按團體時間與需要彈性調整）"
+      },
+      {
+        "key": "參與人數",
+        "value": "由 1 人至 30 人皆可彈性安排（如超過 30 人，可改以講座或分享會形式進行）"
+      },
+      {
+        "key": "活動費用",
+        "value": "全免費義務性質（Pro Bono，歡迎學校、NGO 及社區團體邀約）"
+      },
+      {
+        "key": "器材與門檻",
+        "value": "手機或任何相機均可 · 無需任何攝影經驗"
+      },
+      {
+        "key": "導師簡介",
+        "value": "Corum Chu — 旅遊及街頭攝影師（作品多次入選 IPA 國際攝影大獎及 Leica LFI 藝廊）· 香港中文大學心理學文學碩士（CUHK）· 賓夕法尼亞大學正向心理學證書（UPenn）· 英國牛津大學療癒攝影進修（University of Oxford）"
+      },
+      {
+        "key": "過往受邀單位",
+        "value": "香港藝術發展局（HKADC）· 香港科技大學（HKUST）· 聖保羅書院 · 百老匯電影中心 Kubrick"
+      }
+    ],
+    "sessionsEyebrow": "活動花絮",
+    "sessions": [
+      {
+        "photo": "photos/workshop-hkust.jpg",
+        "alt": "香港科技大學（HKUST）療癒攝影工作坊",
+        "caption": "香港科技大學（HKUST）"
+      },
+      {
+        "photo": "photos/workshop-hkadc.jpg",
+        "alt": "香港藝術發展局（HKADC）療癒攝影工作坊",
+        "caption": "香港藝術發展局（HKADC）"
+      },
+      {
+        "photo": "photos/workshop-stpauls.jpg",
+        "alt": "聖保羅書院療癒攝影工作坊",
+        "caption": "聖保羅書院（St. Paul's College）"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "05 · 常見問題",
+    "heading": "關於工作坊的常見疑問",
+    "items": [
+      {
+        "question": "不懂攝影或沒有專業相機，可以參加嗎？",
+        "answer": "完全可以，一部日常使用的手機已經足夠。工作坊內雖會分享幾個輕鬆易懂的視覺小技巧，目的只是幫助你表達感受，絕不講求複雜參數或專業器材。"
+      },
+      {
+        "question": "療癒攝影跟一般攝影班或臨床心理治療有甚麼分別？",
+        "answer": "一般攝影班重視技術與構圖評分，我們則完全不對作品作美學評判；同時療癒攝影屬日常身心舒壓與自我覺察練習，與由臨床心理學家於輔導室進行的醫療性質攝影治療有所區分。"
+      },
+      {
+        "question": "一場 3 小時的工作坊通常如何進行？",
+        "answer": "標準流程包含概念介紹與暖身體驗、簡短實用拍攝入門、戶外或室內引導式攝影散步（PhotoWalk），以及無壓力的影像對話與分享。時間長短與環節比例皆可按場地與參加者特質彈性調整。"
+      },
+      {
+        "question": "人數有限制嗎？真的完全免費嗎？",
+        "answer": "由 1 人至 30 人皆可彈性安排；如人數超過 30 人，可改以講座或分享會形式進行。針對香港學校、非牟利機構、社福單位及社區團體，此推廣均屬純義務公益（Pro Bono），不收任何導師費用。"
+      },
+      {
+        "question": "如機構想合辦或查詢，應該怎樣聯絡？",
+        "answer": "請直接電郵至 contact@corumchu.com，簡單告知團體背景、大約人數與理想日期即可。"
+      }
+    ]
+  },
+  "closing": {
+    "eyebrow": "與自己的故事對話",
+    "quote": "「每一次拍攝，都是在與自己的故事對話。\n或許我們無法改變過去，但可以選擇如何看見自己。」",
+    "sub": "歡迎學校、NGO、社福單位或社區團體隨時聯絡，免費合辦香港療癒攝影工作坊或攝影散步。",
+    "primaryCtaLabel": "電郵預約：contact@corumchu.com",
+    "secondaryCtaLabel": "Read in English →"
+  }
+}

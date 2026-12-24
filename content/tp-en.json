@@ -1,0 +1,194 @@
+{
+  "seo": {
+    "title": "Therapeutic Photography Hong Kong — Free Workshops & Guided Photowalks | Corum Chu",
+    "description": "Explore Therapeutic Photography in Hong Kong with Corum Chu (MA in Psychology, CUHK; University of Oxford trained). Learn how Awareness, Projection and Narration foster mindfulness and well-being — plus free pro-bono workshops for schools, NGOs and community groups.",
+    "ogTitle": "Therapeutic Photography Hong Kong — Free Workshops & Guided Photowalks | Corum Chu",
+    "ogDescription": "It is not about how beautiful a photograph is, but what it helps us see. Free pro-bono Therapeutic Photography workshops & guided photowalks in Hong Kong.",
+    "ogImage": "photos/workshop-hkust.jpg",
+    "serviceName": "Free Therapeutic Photography Workshops & Guided Photowalks (Hong Kong)",
+    "serviceDescription": "Pro-bono (free) Therapeutic Photography workshops and guided photowalks in Hong Kong facilitated by Corum Chu. Combining mindfulness, psychological projection, and visual storytelling for schools, NGOs, and community groups — no photography experience or professional camera required."
+  },
+  "hero": {
+    "eyebrow": "PRO BONO · HONG KONG",
+    "title": "Therapeutic Photography",
+    "subtitleEn": "",
+    "quote": "“It is not about how beautiful a photograph is, but what it helps us see.”",
+    "body": "Therapeutic Photography invites us to slow down, become more present and reconnect with ourselves and the world around us. Rather than pursuing the perfect image, we use photography as a gentle tool for mindfulness, emotional well-being and self-reflection — no technical expertise or professional equipment required.\n\nBringing together my background in psychology and my passion for photography, I further explored this practice through studying Therapeutic Photography at the University of Oxford in the UK. Since returning to Hong Kong, I have been sharing Therapeutic Photography through free workshops and guided photowalks with schools, universities, NGOs and community groups.",
+    "primaryCtaLabel": "Email: contact@corumchu.com",
+    "secondaryCtaLabel": "Workshop Details ↓",
+    "photo": "photos/tp-hero-grassland.jpg",
+    "photoAlt": "A young child walking quietly toward grazing cattle beneath an open blue sky in Mongolia — travel photograph by Corum Chu",
+    "photoCaption": "Mongolia · Open sky, unhurried pace. · Photograph by Corum Chu"
+  },
+  "practice": {
+    "eyebrow": "01 · THE PRACTICE",
+    "heading": "What is Therapeutic Photography?",
+    "intro": "Built upon two core elements — photographing and reflecting — Therapeutic Photography uses the camera as a bridge between what catches our eye outside and what is moving inside.",
+    "definitionQuote": "“A creative practice that uses photographic activities, image-making and visual dialogue to foster self-understanding, self-care and social connection.”",
+    "definitionSource": "— University of Oxford",
+    "compareHeading": "Phototherapy vs Therapeutic Photography",
+    "compareIntro": "First clarified by Canadian psychologist Judy Weiser, distinguishing between clinical Phototherapy and everyday Therapeutic Photography ensures ethical clarity and opens the practice to everyone.",
+    "colDimension": "Dimension",
+    "colPhototherapy": "Phototherapy",
+    "colTherapeutic": "Therapeutic Photography",
+    "compareRows": [
+      {
+        "dimension": "Facilitator",
+        "phototherapy": "Licensed psychologists or art therapists",
+        "therapeutic": "Open to anyone — self-guided or workshop-facilitated"
+      },
+      {
+        "dimension": "Primary Purpose",
+        "phototherapy": "Trauma processing, emotional release & clinical recovery",
+        "therapeutic": "Self-awareness, emotional expression & personal growth"
+      },
+      {
+        "dimension": "Setting",
+        "phototherapy": "Clinical therapy or counselling rooms",
+        "therapeutic": "Everyday life, education, community arts & workshops"
+      },
+      {
+        "dimension": "Approach",
+        "phototherapy": "Structured, directive & psychodynamic (often 1-on-1)",
+        "therapeutic": "Flexible, participant-led exploration, photowalks & reflection"
+      }
+    ],
+    "tableNote": "Reference: The Essentials of Therapeutic Photography: A Practitioner's Guide by Dr. Graham Wilson. Therapeutic Photography workshops are designed for mindfulness and well-being, and do not substitute for clinical psychotherapy."
+  },
+  "framework": {
+    "eyebrow": "02 · THE FRAMEWORK",
+    "heading": "Three Steps of Therapeutic Photography",
+    "intro": "You do not need to master every camera rule — framing, focus and light are simply tools to give voice to what matters. What counts most is presence and sincerity when pressing the shutter.",
+    "steps": [
+      {
+        "num": "STEP 01",
+        "title": "Awareness",
+        "subtitle": "Slowing Down",
+        "description": "Pause and tune back into your breathing, surroundings, light and subtle details. Let go of hunting for the “perfect shot” and notice what quietly draws your attention."
+      },
+      {
+        "num": "STEP 02",
+        "title": "Projection",
+        "subtitle": "Seeing Within",
+        "description": "Human beings naturally project emotions, values and lived experiences onto external imagery. Through open visual prompts, the lens gives shape to feelings that are hard to put into words."
+      },
+      {
+        "num": "STEP 03",
+        "title": "Narration",
+        "subtitle": "Making Meaning",
+        "description": "Revisit the photographs you made, reflect on why a frame resonated, and weave scattered emotions into a coherent personal story — individually or within a supportive circle."
+      }
+    ]
+  },
+  "interlude": {
+    "photo": "photos/tp-interlude-railway.jpg",
+    "photoAlt": "Two travellers crossing quiet mountain railway tracks in Taiwan framed by lush greenery — photograph by Corum Chu",
+    "photoCaption": "Taiwan · Slowing down to notice light, quietness and the space in between. · Photograph by Corum Chu"
+  },
+  "ethos": {
+    "eyebrow": "03 · WORKSHOP ETHOS",
+    "heading": "A Non-Judgmental Space",
+    "intro": "Every workshop blends gentle grounding, accessible visual pointers, a guided photowalk and open reflection — anchored by four shared principles.",
+    "principles": [
+      {
+        "title": "Process Over Perfection",
+        "description": "This is not a photography contest. We let go of obsessing over composition or gear and ask instead: “What moved me to press the shutter at this moment?”"
+      },
+      {
+        "title": "Zero Technical Critique",
+        "description": "During sharing circles, no one critiques aesthetics or camera technique — we simply listen and accompany the story, emotion and meaning behind each image."
+      },
+      {
+        "title": "Respect Boundaries & Privacy",
+        "description": "We honour personal space during reflection and ask consent before photographing others, creating trust for everyone in the room."
+      },
+      {
+        "title": "Every Emotion Is Welcome",
+        "description": "Calm, joy, curiosity, fatigue or uncertainty are all valid. Participants are invited to meet their genuine present state without pressure."
+      }
+    ]
+  },
+  "workshop": {
+    "eyebrow": "04 · PRO BONO WORKSHOPS",
+    "heading": "Bring a Free Session to Your Community",
+    "intro": "I believe the therapeutic benefits of photography should be accessible to everyone. If your school, university, NGO or community group in Hong Kong would like to organise a workshop or guided photowalk, I would be delighted to volunteer my time.",
+    "ctaLabel": "Enquire: contact@corumchu.com",
+    "details": [
+      {
+        "key": "Typical Duration",
+        "value": "Around 3 hours (flexible — can be adapted to your schedule)"
+      },
+      {
+        "key": "Group Size",
+        "value": "1–30 participants (flexible; for groups over 30, sessions can be adapted into a talk or seminar)"
+      },
+      {
+        "key": "Fee",
+        "value": "Free of charge (Pro Bono — volunteered for schools, NGOs & community groups)"
+      },
+      {
+        "key": "Gear & Level",
+        "value": "Smartphone or any camera welcome · Zero photography experience needed"
+      },
+      {
+        "key": "Facilitator",
+        "value": "Corum Chu — Travel & Street Photographer (Multiple IPA Official Selections & Leica LFI Gallery Selections) · MA in Psychology (CUHK) · Positive Psychology Certificate (UPenn) · Therapeutic Photography (University of Oxford)"
+      },
+      {
+        "key": "Selected Engagements",
+        "value": "Hong Kong Arts Development Council (HKADC) · HKUST · St. Paul's College · Kubrick at Broadway Cinematheque"
+      }
+    ],
+    "sessionsEyebrow": "PAST SESSIONS",
+    "sessions": [
+      {
+        "photo": "photos/workshop-hkust.jpg",
+        "alt": "Therapeutic Photography workshop at HKUST",
+        "caption": "HKUST"
+      },
+      {
+        "photo": "photos/workshop-hkadc.jpg",
+        "alt": "Therapeutic Photography workshop with Hong Kong Arts Development Council (HKADC)",
+        "caption": "Hong Kong Arts Development Council (HKADC)"
+      },
+      {
+        "photo": "photos/workshop-stpauls.jpg",
+        "alt": "Therapeutic Photography workshop at St. Paul's College",
+        "caption": "St. Paul's College"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "05 · FREQUENTLY ASKED QUESTIONS",
+    "heading": "Common Questions",
+    "items": [
+      {
+        "question": "Do I need photography skills or a professional camera to join?",
+        "answer": "Not at all. A smartphone is more than enough. We share a few simple visual pointers solely to help you express what you notice — the heart of the session is mindfulness, curiosity and personal reflection."
+      },
+      {
+        "question": "How is Therapeutic Photography different from a photography class or clinical therapy?",
+        "answer": "Unlike a technical photography course, we do not grade lighting or composition. Unlike clinical Phototherapy led by a therapist in a counselling room, Therapeutic Photography is an open, everyday well-being practice focused on self-awareness, stress relief and connection."
+      },
+      {
+        "question": "What happens during a typical 3-hour session?",
+        "answer": "A standard session combines a relaxed warm-up and introduction to Therapeutic Photography, simple visual tools, a mindful guided photowalk indoors or outdoors, and a safe, non-judgmental sharing circle. Both timing and format can be tailored flexibly to your venue and audience."
+      },
+      {
+        "question": "Is there a minimum group size or facilitator fee?",
+        "answer": "Workshops comfortably accommodate anywhere from 1 to 30 participants (flexible). For larger groups of more than 30 people, the session can be adapted into a talk or seminar. All sessions for schools, NGOs and community organisations in Hong Kong are offered pro bono — completely free of facilitator charges."
+      },
+      {
+        "question": "How can our organisation enquire or schedule a workshop?",
+        "answer": "Write to contact@corumchu.com with a brief note about your school, NGO or group, approximate headcount, and preferred dates."
+      }
+    ]
+  },
+  "closing": {
+    "eyebrow": "BEGIN THE CONVERSATION",
+    "quote": "“Every photograph is a conversation with our own story. We may not be able to change the past, yet we can choose how we see ourselves.”",
+    "sub": "Interested in hosting a free Therapeutic Photography workshop or guided photowalk in Hong Kong? Reach out anytime.",
+    "primaryCtaLabel": "Email: contact@corumchu.com",
+    "secondaryCtaLabel": "閱讀繁體中文版 →"
+  }
+}

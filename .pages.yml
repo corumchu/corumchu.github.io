@@ -269,3 +269,535 @@ content:
           - name: caption
             label: Caption
             type: string
+
+  - name: tp_en
+    label: Page 03 — Therapeutic Photography (EN)
+    type: file
+    path: content/tp-en.json
+    fields:
+      - name: seo
+        label: SEO & Share Preview
+        type: object
+        fields:
+          - name: title
+            label: Page Title (Browser & Google)
+            type: string
+          - name: description
+            label: Meta Description (Google Search Snippet)
+            type: text
+          - name: ogTitle
+            label: Share Card Title
+            type: string
+          - name: ogDescription
+            label: Share Card Description
+            type: text
+          - name: ogImage
+            label: Share Card Photo
+            type: image
+          - name: serviceName
+            label: Structured Data — Service Name
+            type: string
+          - name: serviceDescription
+            label: Structured Data — Service Summary
+            type: text
+      - name: hero
+        label: Hero Section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Top Eyebrow
+            type: string
+          - name: title
+            label: Main Headline
+            type: string
+          - name: quote
+            label: Opening Quote
+            type: text
+          - name: body
+            label: Intro Paragraphs (separate paragraphs with a blank line)
+            type: text
+          - name: primaryCtaLabel
+            label: Email Button Label
+            type: string
+          - name: secondaryCtaLabel
+            label: Details Button Label
+            type: string
+          - name: photo
+            label: Hero Travel Photograph
+            type: image
+          - name: photoAlt
+            label: Hero Photo Alt Text (SEO)
+            type: string
+          - name: photoCaption
+            label: Hero Photo Caption
+            type: string
+      - name: practice
+        label: 01 · What is Therapeutic Photography & Comparison
+        type: object
+        fields:
+          - name: eyebrow
+            label: Section Eyebrow
+            type: string
+          - name: heading
+            label: Section Heading
+            type: string
+          - name: intro
+            label: Section Intro
+            type: text
+          - name: definitionQuote
+            label: Oxford Definition Quote
+            type: text
+          - name: definitionSource
+            label: Quote Source
+            type: string
+          - name: compareHeading
+            label: Comparison Table Heading
+            type: string
+          - name: compareIntro
+            label: Comparison Intro
+            type: text
+          - name: colDimension
+            label: Column 1 Header
+            type: string
+          - name: colPhototherapy
+            label: Column 2 Header
+            type: string
+          - name: colTherapeutic
+            label: Column 3 Header
+            type: string
+          - name: compareRows
+            label: Comparison Rows
+            type: object
+            list: true
+            fields:
+              - name: dimension
+                label: Dimension
+                type: string
+              - name: phototherapy
+                label: Phototherapy
+                type: text
+              - name: therapeutic
+                label: Therapeutic Photography
+                type: text
+          - name: tableNote
+            label: Reference Footnote
+            type: text
+      - name: framework
+        label: 02 · Three Steps Framework
+        type: object
+        fields:
+          - name: eyebrow
+            label: Section Eyebrow
+            type: string
+          - name: heading
+            label: Section Heading
+            type: string
+          - name: intro
+            label: Section Intro
+            type: text
+          - name: steps
+            label: Steps
+            type: object
+            list: true
+            fields:
+              - name: num
+                label: Step Label (e.g. STEP 01)
+                type: string
+              - name: title
+                label: Step Title
+                type: string
+              - name: subtitle
+                label: Subtitle
+                type: string
+              - name: description
+                label: Description
+                type: text
+      - name: interlude
+        label: Visual Interlude Photograph
+        type: object
+        fields:
+          - name: photo
+            label: Travel Photograph
+            type: image
+          - name: photoAlt
+            label: Alt Text (SEO)
+            type: string
+          - name: photoCaption
+            label: Caption
+            type: string
+      - name: ethos
+        label: 03 · Workshop Ethos (Safe Space Principles)
+        type: object
+        fields:
+          - name: eyebrow
+            label: Section Eyebrow
+            type: string
+          - name: heading
+            label: Section Heading
+            type: string
+          - name: intro
+            label: Section Intro
+            type: text
+          - name: principles
+            label: Principles
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Principle Title
+                type: string
+              - name: description
+                label: Description
+                type: text
+      - name: workshop
+        label: 04 · Pro Bono Workshop Details & Past Sessions
+        type: object
+        fields:
+          - name: eyebrow
+            label: Section Eyebrow
+            type: string
+          - name: heading
+            label: Section Heading
+            type: string
+          - name: intro
+            label: Section Intro
+            type: text
+          - name: ctaLabel
+            label: Enquire Button Label
+            type: string
+          - name: details
+            label: Workshop Details Ledger
+            type: object
+            list: true
+            fields:
+              - name: key
+                label: Label
+                type: string
+              - name: value
+                label: Value
+                type: text
+          - name: sessionsEyebrow
+            label: Past Sessions Subheading
+            type: string
+          - name: sessions
+            label: Past Session Photos
+            type: object
+            list: true
+            fields:
+              - name: photo
+                label: Photo
+                type: image
+              - name: alt
+                label: Alt Text (SEO)
+                type: string
+              - name: caption
+                label: Caption
+                type: string
+      - name: faq
+        label: 05 · Frequently Asked Questions
+        type: object
+        fields:
+          - name: eyebrow
+            label: Section Eyebrow
+            type: string
+          - name: heading
+            label: Section Heading
+            type: string
+          - name: items
+            label: Questions & Answers (automatically synced to Google FAQ SEO)
+            type: object
+            list: true
+            fields:
+              - name: question
+                label: Question
+                type: string
+              - name: answer
+                label: Answer
+                type: text
+      - name: closing
+        label: Closing Section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: quote
+            label: Closing Quote
+            type: text
+          - name: sub
+            label: Closing Subtitle
+            type: text
+          - name: primaryCtaLabel
+            label: Email Button Label
+            type: string
+          - name: secondaryCtaLabel
+            label: Language Switch Button Label
+            type: string
+
+  - name: tp_zh
+    label: Page 04 — 療癒攝影專頁 (繁體中文)
+    type: file
+    path: content/tp-zh.json
+    fields:
+      - name: seo
+        label: SEO 與分享預覽
+        type: object
+        fields:
+          - name: title
+            label: 網頁標題（瀏覽器與 Google 搜尋）
+            type: string
+          - name: description
+            label: Meta 摘要（Google 搜尋簡介）
+            type: text
+          - name: ogTitle
+            label: 分享預覽標題
+            type: string
+          - name: ogDescription
+            label: 分享預覽簡介
+            type: text
+          - name: ogImage
+            label: 分享預覽相片
+            type: image
+          - name: serviceName
+            label: 結構化資料 — 服務名稱
+            type: string
+          - name: serviceDescription
+            label: 結構化資料 — 服務簡介
+            type: text
+      - name: hero
+        label: 頂部主視覺區
+        type: object
+        fields:
+          - name: eyebrow
+            label: 頂部標籤
+            type: string
+          - name: title
+            label: 主標題
+            type: string
+          - name: subtitleEn
+            label: 英文副標（選填）
+            type: string
+          - name: quote
+            label: 引言
+            type: text
+          - name: body
+            label: 導言段落（空一行分段）
+            type: text
+          - name: primaryCtaLabel
+            label: 電郵按鈕文字
+            type: string
+          - name: secondaryCtaLabel
+            label: 詳情按鈕文字
+            type: string
+          - name: photo
+            label: 主視覺旅行相片
+            type: image
+          - name: photoAlt
+            label: 相片替代文字（SEO）
+            type: string
+          - name: photoCaption
+            label: 相片圖說
+            type: string
+      - name: practice
+        label: 01 · 核心概念與對比表
+        type: object
+        fields:
+          - name: eyebrow
+            label: 區塊標籤
+            type: string
+          - name: heading
+            label: 區塊標題
+            type: string
+          - name: intro
+            label: 區塊導言
+            type: text
+          - name: definitionQuote
+            label: 牛津大學定義引言
+            type: text
+          - name: definitionSource
+            label: 引言出處
+            type: string
+          - name: compareHeading
+            label: 對比表標題
+            type: string
+          - name: compareIntro
+            label: 對比表導言
+            type: text
+          - name: colDimension
+            label: 第一欄標題
+            type: string
+          - name: colPhototherapy
+            label: 第二欄標題
+            type: string
+          - name: colTherapeutic
+            label: 第三欄標題
+            type: string
+          - name: compareRows
+            label: 對比內容列
+            type: object
+            list: true
+            fields:
+              - name: dimension
+                label: 比較項目
+                type: string
+              - name: phototherapy
+                label: 攝影治療
+                type: text
+              - name: therapeutic
+                label: 療癒攝影
+                type: text
+          - name: tableNote
+            label: 參考文獻與備註
+            type: text
+      - name: framework
+        label: 02 · 療癒攝影三步曲
+        type: object
+        fields:
+          - name: eyebrow
+            label: 區塊標籤
+            type: string
+          - name: heading
+            label: 區塊標題
+            type: string
+          - name: intro
+            label: 區塊導言
+            type: text
+          - name: steps
+            label: 三步曲卡片
+            type: object
+            list: true
+            fields:
+              - name: num
+                label: 步驟編號
+                type: string
+              - name: title
+                label: 標題
+                type: string
+              - name: subtitle
+                label: 英文副標
+                type: string
+              - name: description
+                label: 內容說明
+                type: text
+      - name: interlude
+        label: 視覺留白旅行相片
+        type: object
+        fields:
+          - name: photo
+            label: 旅行相片
+            type: image
+          - name: photoAlt
+            label: 相片替代文字（SEO）
+            type: string
+          - name: photoCaption
+            label: 相片圖說
+            type: string
+      - name: ethos
+        label: 03 · 工作坊氛圍（四項原則）
+        type: object
+        fields:
+          - name: eyebrow
+            label: 區塊標籤
+            type: string
+          - name: heading
+            label: 區塊標題
+            type: string
+          - name: intro
+            label: 區塊導言
+            type: text
+          - name: principles
+            label: 原則卡片
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: 原則標題
+                type: string
+              - name: description
+                label: 原則說明
+                type: text
+      - name: workshop
+        label: 04 · 公益工作坊詳情與活動花絮
+        type: object
+        fields:
+          - name: eyebrow
+            label: 區塊標籤
+            type: string
+          - name: heading
+            label: 區塊標題
+            type: string
+          - name: intro
+            label: 區塊導言
+            type: text
+          - name: ctaLabel
+            label: 查詢按鈕文字
+            type: string
+          - name: details
+            label: 工作坊詳情項目
+            type: object
+            list: true
+            fields:
+              - name: key
+                label: 項目名稱
+                type: string
+              - name: value
+                label: 項目內容
+                type: text
+          - name: sessionsEyebrow
+            label: 活動花絮標題
+            type: string
+          - name: sessions
+            label: 活動花絮相片
+            type: object
+            list: true
+            fields:
+              - name: photo
+                label: 相片
+                type: image
+              - name: alt
+                label: 相片替代文字（SEO）
+                type: string
+              - name: caption
+                label: 圖說
+                type: string
+      - name: faq
+        label: 05 · 常見問題（FAQ）
+        type: object
+        fields:
+          - name: eyebrow
+            label: 區塊標籤
+            type: string
+          - name: heading
+            label: 區塊標題
+            type: string
+          - name: items
+            label: 問答列表（會自動同步至 Google FAQ 結構化資料）
+            type: object
+            list: true
+            fields:
+              - name: question
+                label: 問題
+                type: string
+              - name: answer
+                label: 解答
+                type: text
+      - name: closing
+        label: 頁尾結語區
+        type: object
+        fields:
+          - name: eyebrow
+            label: 頂部標籤
+            type: string
+          - name: quote
+            label: 結語引言（支援換行）
+            type: text
+          - name: sub
+            label: 副標文字
+            type: text
+          - name: primaryCtaLabel
+            label: 電郵按鈕文字
+            type: string
+          - name: secondaryCtaLabel
+            label: 語言切換按鈕文字
+            type: string
+
