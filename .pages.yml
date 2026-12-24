@@ -1,0 +1,271 @@
+media:
+  input: photos
+  output: photos
+
+content:
+  - name: home
+    label: Home Page & Links
+    type: file
+    path: content/home.json
+    fields:
+      - name: name
+        label: Brand Name
+        type: string
+      - name: location
+        label: Location
+        type: string
+      - name: email
+        label: Contact Email
+        type: string
+      - name: eyebrow
+        label: Top Eyebrow
+        type: string
+      - name: subhead
+        label: Hero Subheading
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: prompt
+        label: Hero Prompt Line
+        type: string
+      - name: identityLeft
+        label: Identity 01 — Marketing & Psychology Card
+        type: object
+        fields:
+          - name: photo
+            label: Cover Photo (3:2 recommended)
+            type: image
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: title
+            label: Title
+            type: text
+          - name: summary
+            label: Short Summary
+            type: text
+          - name: highlights
+            label: Highlights Line
+            type: string
+          - name: cta
+            label: Button Label
+            type: string
+      - name: identityRight
+        label: Identity 02 — Photography Card
+        type: object
+        fields:
+          - name: photo
+            label: Cover Photo (3:2 recommended)
+            type: image
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: title
+            label: Title
+            type: text
+          - name: summary
+            label: Short Summary
+            type: text
+          - name: highlights
+            label: Highlights Line
+            type: string
+          - name: cta
+            label: Button Label
+            type: string
+      - name: aboutEyebrow
+        label: About Eyebrow
+        type: string
+      - name: aboutTitle
+        label: About Title
+        type: string
+      - name: aboutBody
+        label: About Paragraph
+        type: text
+      - name: links
+        label: Official Social Links
+        type: object
+        fields:
+          - name: linkedin
+            label: Personal LinkedIn
+            type: string
+          - name: facebook
+            label: Business Psychology Facebook
+            type: string
+          - name: instagramBusiness
+            label: Business Psychology Instagram
+            type: string
+          - name: threads
+            label: Business Psychology Threads
+            type: string
+          - name: instagramPhoto
+            label: Photography Instagram (@corum.photo)
+            type: string
+
+  - name: business
+    label: Page 01 — Marketing & Business Psychology
+    type: file
+    path: content/business.json
+    fields:
+      - name: eyebrow
+        label: Eyebrow
+        type: string
+      - name: title
+        label: Headline
+        type: text
+      - name: bio
+        label: Short Intro
+        type: text
+      - name: editorialPhoto
+        label: Profile Avatar Photo
+        type: image
+      - name: dossierSections
+        label: Executive Dossier (Experience, Education, Credentials, Teaching, Memberships)
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Section Heading
+            type: string
+          - name: layout
+            label: Layout (two-col or list)
+            type: select
+            options:
+              values:
+                - two-col
+                - list
+          - name: items
+            label: Entries
+            type: object
+            list: true
+            fields:
+              - name: primary
+                label: Role / Credential / Degree
+                type: string
+              - name: tag
+                label: Short Designation Badge (Optional, e.g. CPFinT(M))
+                type: string
+              - name: secondary
+                label: Organization / Awarding Body / University
+                type: string
+      - name: speakingEyebrow
+        label: Speaking Gallery Eyebrow
+        type: string
+      - name: speakingPhotos
+        label: Speaking & Teaching Photos
+        type: object
+        list: true
+        fields:
+          - name: src
+            label: Photo
+            type: image
+          - name: caption
+            label: Caption
+            type: string
+      - name: channelEyebrow
+        label: Channel Section Eyebrow
+        type: string
+      - name: channelTitle
+        label: Channel Section Headline
+        type: string
+      - name: channelBody
+        label: Channel Description
+        type: text
+      - name: threadsProfileUrl
+        label: Threads Profile URL (for Official Embed)
+        type: string
+      - name: threadsPosts
+        label: Featured Threads Post URLs (Optional — paste Threads post links)
+        type: string
+        list: true
+
+  - name: photography
+    label: Page 02 — Street & Travel Photography
+    type: file
+    path: content/photography.json
+    fields:
+      - name: eyebrow
+        label: Eyebrow
+        type: string
+      - name: title
+        label: Headline
+        type: text
+      - name: avatarPhoto
+        label: Photographer Circular Avatar Photo
+        type: image
+      - name: lead
+        label: Short Intro
+        type: text
+      - name: galleryEyebrow
+        label: Gallery Eyebrow
+        type: string
+      - name: galleryTitle
+        label: Gallery Heading
+        type: string
+      - name: galleryHint
+        label: Gallery Hint
+        type: string
+      - name: gallery
+        label: I · Recognized Works (IPA & LFI Gallery only)
+        type: object
+        list: true
+        fields:
+          - name: src
+            label: Photograph
+            type: image
+          - name: category
+            label: Recognition (ipa or lfi)
+            type: select
+            options:
+              values:
+                - ipa
+                - lfi
+          - name: badge
+            label: Distinction Badge
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: location
+            label: Category / Subtitle
+            type: string
+          - name: story
+            label: Short Story (shown in Lightbox)
+            type: text
+      - name: workshopEyebrow
+        label: II · Workshop Eyebrow
+        type: string
+      - name: workshopTitle
+        label: II · Workshop Headline
+        type: text
+      - name: workshopQuote
+        label: Pull Quote
+        type: text
+      - name: workshopBody
+        label: Workshop Description
+        type: text
+      - name: workshopDetails
+        label: Workshop Details
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Label
+            type: string
+          - name: value
+            label: Value
+            type: string
+      - name: workshopMomentsLabel
+        label: Past Sessions Subheading
+        type: string
+      - name: workshopGallery
+        label: Past Workshop Photos (Displayed Below Description)
+        type: object
+        list: true
+        fields:
+          - name: src
+            label: Photo
+            type: image
+          - name: caption
+            label: Caption
+            type: string

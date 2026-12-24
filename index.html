@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corum Chu — Marketer, Business Psychologist &amp; Photographer</title>
+  <meta name="description" content="Official personal website of Corum Chu — Hong Kong digital marketing leader, business psychologist, AI speaker, IPA Official Selection &amp; Leica LFI Gallery street photographer, and host of free Therapeutic Photography workshops." />
+  <link rel="canonical" href="https://corumchu.com/" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Corum Chu — Marketer, Business Psychologist &amp; Photographer" />
+  <meta property="og:description" content="Understanding human behaviour — in markets and through the lens. Digital marketing &amp; business psychology, plus IPA Official Selection and Leica LFI Gallery photography." />
+  <meta property="og:url" content="https://corumchu.com/" />
+  <meta property="og:image" content="https://corumchu.com/photos/street-lisbon-tram.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <script>
+    (function () {
+      var h = (window.location.hash || "").replace("#", "").toLowerCase();
+      if (h === "photography" || h === "photo" || h === "gallery") {
+        document.documentElement.setAttribute("data-initial-theme", "dark");
+      }
+    })();
+  </script>
+  <link rel="preload" href="fonts/outfit-variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data (Google & AI Agents) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Corum Chu",
+    "url": "https://corumchu.com",
+    "email": "mailto:contact@corumchu.com",
+    "image": "https://corumchu.com/photos/street-lisbon-tram.jpg",
+    "jobTitle": "Digital Marketing Strategist, Business Psychologist & Street Photographer",
+    "description": "Hong Kong-based digital marketing leader with 20+ years of experience (Former Head of Marketing, AGBA / Convoy Financial Services; Former Digital Marketing Lead, HKT Tap & Go, 3HK and SmarTone), Chartered Marketer & Fellow (FCIM) of CIM UK, Certified Fintech Professional (Management) (CPFinT(M)) of HKIB, Certified ScrumMaster (CSM) of Scrum Alliance, Member of the Hong Kong Psychological Society (HKPS), Association for Business Psychology (ABP, UK), and American Psychological Association (APA), MBA (Warwick Business School), MA in Psychology (CUHK), BBA in Marketing (HKUST), Visiting Lecturer (PolyU), MBA Mentor (CityUHK), street & travel photographer across 30+ countries (IPA Official Selection & Leica LFI Gallery), and host of free Therapeutic Photography workshops.",
+    "homeLocation": {
+      "@type": "Place",
+      "name": "Hong Kong"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Warwick Business School, University of Warwick"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "The Chinese University of Hong Kong"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "The Hong Kong University of Science and Technology"
+      }
+    ],
+    "hasCredential": [
+      { "@type": "EducationalOccupationalCredential", "name": "Chartered Marketer — Chartered Institute of Marketing (UK)" },
+      { "@type": "EducationalOccupationalCredential", "name": "Certified Fintech Professional (Management) (CPFinT(M)) — Hong Kong Institute of Bankers (HKIB)" },
+      { "@type": "EducationalOccupationalCredential", "name": "Certified ScrumMaster (CSM) — Scrum Alliance" },
+      { "@type": "EducationalOccupationalCredential", "name": "Certificate in Positive Psychology — University of Pennsylvania" },
+      { "@type": "EducationalOccupationalCredential", "name": "Therapeutic Photography Training — University of Oxford" }
+    ],
+    "memberOf": [
+      { "@type": "Organization", "name": "Chartered Institute of Marketing (UK) — Fellow (FCIM)" },
+      { "@type": "Organization", "name": "Hong Kong Psychological Society (HKPS)" },
+      { "@type": "Organization", "name": "Association for Business Psychology (ABP), UK" },
+      { "@type": "Organization", "name": "American Psychological Association (APA)" }
+    ],
+    "award": [
+      "IPA 2026 Official Selection (People, Street Photography) — The Urban Throne",
+      "IPA 2026 Official Selection (People, Street Photography) — The Quiet Bond",
+      "IPA 2026 Official Selection (Editorial / Press, Contemporary Issues) — Threshold of Silence",
+      "Leica Fotografie International (LFI) Gallery Selection (Asia | Australia | Oceania) — Steppe Routine",
+      "Leica Fotografie International (LFI) Gallery Selection (Beauty | Fashion) — Waiting for the Train",
+      "Leica Fotografie International (LFI) Gallery Selection (Portrait) — Eyes Amidst Urban Glare",
+      "Best Tech PR Campaign — Marketing-Interactive (2014)"
+    ],
+    "knowsAbout": [
+      "Digital Marketing Strategy",
+      "Business Psychology",
+      "AI Marketing Transformation",
+      "Digital Wealth",
+      "Street Photography",
+      "Travel Photography",
+      "Therapeutic Photography"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/corumchu",
+      "https://www.threads.com/@corum.business.psychology/",
+      "https://www.instagram.com/corum.business.psychology/",
+      "https://www.facebook.com/corum.business.psychology",
+      "https://www.instagram.com/corum.photo/"
+    ]
+  }
+  </script>
+</head>
+<body data-theme="light">
+
+  <!-- MINIMAL FIXED HEADER -->
+  <header id="site-header" class="site-header is-light">
+    <button id="brand-home" class="brand-mark" type="button" aria-label="Corum Chu Home">
+      <span>Corum Chu</span>
+    </button>
+
+    <nav class="header-nav" aria-label="Primary">
+      <div class="nav-links">
+        <button id="nav-home" class="nav-link is-active" type="button">Home</button>
+        <button id="nav-strategist" class="nav-link" type="button">As Marketer &amp; Psychologist</button>
+        <button id="nav-photography" class="nav-link" type="button">As Photographer</button>
+      </div>
+
+      <div class="mobile-quick-nav" aria-label="Quick identity switch">
+        <button id="mnav-strategist" class="mobile-nav-btn" type="button">As Marketer</button>
+        <button id="mnav-photography" class="mobile-nav-btn" type="button">As Photographer</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================================================================
+         VIEW 0: FIRST PAGE — BOTH IDENTITIES DISPLAYED IMMEDIATELY
+         ================================================================ -->
+    <section id="view-portal" class="view is-active" aria-label="Two Identities of Corum Chu">
+      <div class="portal-page">
+        <div class="portal-masthead">
+          <span id="portal-eyebrow" class="eyebrow">HONG KONG</span>
+          <h1 class="masthead-name">Corum Chu</h1>
+          <p id="portal-subhead" class="masthead-subhead">One person. Two worlds.</p>
+          <p id="portal-tagline" class="masthead-tagline">Two distinct sides of my life — one shaped by business, psychology and technology; the other by photography, curiosity and the art of observation.</p>
+          <p id="portal-prompt" class="masthead-prompt">Explore either side of me.</p>
+        </div>
+
+        <div class="dual-grid">
+          <!-- Identity 01: Marketer & Business Psychologist -->
+          <article id="portal-left" class="identity-card identity-card--business" role="button" tabindex="0">
+            <div class="identity-media photo-slot">
+              <img id="portal-left-img" src="photos/keynote-cityu.jpg" alt="Corum Chu delivering AI & Marketing Keynote at City University of Hong Kong" />
+            </div>
+            <div class="identity-content">
+              <div class="identity-copy">
+                <div class="identity-top-row">
+                  <span id="portal-left-eyebrow" class="identity-num">THE PROFESSIONAL SIDE</span>
+                </div>
+                <h2 id="portal-left-title" class="identity-title">Marketer &amp;
+Business Psychologist</h2>
+                <p id="portal-left-sub" class="identity-summary"></p>
+              </div>
+              <div class="identity-bottom">
+                <div id="portal-left-highlights" class="identity-highlights"></div>
+                <div class="identity-footer">
+                  <span class="identity-cta"><span id="portal-left-cta">Explore</span> <span aria-hidden="true">→</span></span>
+                  <span class="identity-handle-hint">@corum.business.psychology</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Identity 02: Street & Travel Photographer -->
+          <article id="portal-right" class="identity-card identity-card--photo" role="button" tabindex="0">
+            <div class="identity-media photo-slot">
+              <img id="portal-right-img" src="photos/street-lisbon-tram.jpg" alt="Corum Chu — Golden Descent, Lisbon Street Photography" />
+            </div>
+            <div class="identity-content">
+              <div class="identity-copy">
+                <div class="identity-top-row">
+                  <span id="portal-right-eyebrow" class="identity-num">THE CREATIVE SIDE</span>
+                </div>
+                <h2 id="portal-right-title" class="identity-title">Street &amp; Travel
+Photographer</h2>
+                <p id="portal-right-sub" class="identity-summary"></p>
+              </div>
+              <div class="identity-bottom">
+                <div id="portal-right-highlights" class="identity-highlights"></div>
+                <div class="identity-footer">
+                  <span class="identity-cta"><span id="portal-right-cta">Explore</span> <span aria-hidden="true">→</span></span>
+                  <span class="identity-handle-hint">@corum.photo</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Quiet Unified Overview Below the Fold (SEO + AI Grounding) -->
+      <div id="overview" class="portal-overview">
+        <div class="overview-inner">
+          <span id="overview-eyebrow" class="eyebrow">ABOUT</span>
+          <h2 id="overview-title" class="overview-title">One observer, two lenses.</h2>
+          <p id="overview-body" class="overview-body"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VIEW 1: AS MARKETER & BUSINESS PSYCHOLOGIST
+         ================================================================ -->
+    <section id="view-strategist" class="view page-shell" aria-label="As Marketer and Business Psychologist">
+      <div class="section">
+        <div class="container">
+          <div class="back-bar">
+            <button id="strat-back" class="back-btn" type="button">← Both Identities</button>
+          </div>
+
+          <div class="strategist-intro">
+            <div class="profile-header-row">
+              <div class="profile-avatar photo-slot">
+                <img id="strat-img" src="photos/portrait-corum.jpg" alt="Corum Chu" />
+                <button type="button" class="swap-overlay-btn swap-overlay-btn--mini" data-swap-slot="strategistEditorial">Swap</button>
+              </div>
+              <div>
+                <span id="strat-eyebrow" class="eyebrow" style="margin-bottom: 0.35rem;">01 · AS MARKETER &amp; BUSINESS PSYCHOLOGIST</span>
+                <div class="profile-submeta">Corum Chu · Hong Kong</div>
+              </div>
+            </div>
+
+            <h1 id="strat-title" class="display-title">Strategy Meets
+Human Psychology.</h1>
+            <p id="strat-bio" class="lead-copy" style="margin-bottom: 0;"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHAPTER I: EXECUTIVE DOSSIER (EXPERIENCE · CREDENTIALS · EDUCATION · TEACHING · CONTACT) -->
+      <div class="biz-band biz-band--dossier">
+        <div class="container">
+          <div class="dossier-wrapper">
+            <div id="strat-profile-ledger" class="dossier-list"></div>
+
+            <div class="dossier-section dossier-section--contact">
+              <div class="dossier-label-col">
+                <span class="dossier-label">CONTACT</span>
+              </div>
+              <div class="dossier-entries dossier-entries--two-col">
+                <a id="link-email-biz" class="contact-card" href="mailto:contact@corumchu.com">
+                  <span class="contact-card-label">Email</span>
+                  <span class="contact-card-value"><span class="contact-email-text">contact@corumchu.com</span> <span class="contact-arrow" aria-hidden="true">↗</span></span>
+                </a>
+                <a id="link-linkedin" class="contact-card" href="#" target="_blank" rel="noopener noreferrer">
+                  <span class="contact-card-label">LinkedIn</span>
+                  <span class="contact-card-value">linkedin.com/in/corumchu <span class="contact-arrow" aria-hidden="true">↗</span></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHAPTER II: SPEAKING & TEACHING VISUAL SHOWCASE -->
+      <div class="biz-band biz-band--speaking">
+        <div class="container">
+          <span id="strat-speaking-eyebrow" class="eyebrow">SPEAKING &amp; TEACHING</span>
+          <div id="strat-speaking-grid" class="speaking-grid"></div>
+        </div>
+      </div>
+
+      <!-- CHAPTER III: CORUM.BUSINESS.PSYCHOLOGY & OFFICIAL THREADS EMBED -->
+      <div class="biz-band biz-band--channel">
+        <div class="container">
+          <div class="channel-showcase">
+            <div>
+              <span id="strat-channel-eyebrow" class="eyebrow">CORUM.BUSINESS.PSYCHOLOGY</span>
+              <h2 id="strat-channel-title" class="section-heading" style="margin-bottom: 1rem;">Applied Psychology for Modern Business.</h2>
+              <p id="strat-channel-body" class="pillar-desc" style="margin-bottom: 2rem; max-width: 44ch;"></p>
+
+              <div class="social-list" style="max-width: 440px;">
+                <a id="link-threads" class="social-row" href="#" target="_blank" rel="noopener noreferrer">
+                  <span class="social-platform">Threads</span>
+                  <span class="social-handle">@corum.business.psychology ↗</span>
+                </a>
+                <a id="link-ig-biz" class="social-row" href="#" target="_blank" rel="noopener noreferrer">
+                  <span class="social-platform">Instagram</span>
+                  <span class="social-handle">@corum.business.psychology ↗</span>
+                </a>
+                <a id="link-fb" class="social-row" href="#" target="_blank" rel="noopener noreferrer">
+                  <span class="social-platform">Facebook</span>
+                  <span class="social-handle">corum.business.psychology ↗</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="fb-feed-shell">
+              <div class="fb-feed-header">
+                <span class="eyebrow" style="margin: 0;">LIVE · THREADS</span>
+                <a id="threads-feed-open" href="https://www.threads.com/@corum.business.psychology/" target="_blank" rel="noopener noreferrer" style="font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600;">Open Threads ↗</a>
+              </div>
+              <div id="threads-feed-container" class="threads-feed-body">
+                <blockquote class="text-post-media" data-text-post-permalink="https://www.threads.com/@corum.business.psychology/" data-text-post-version="0" style="background:#FFF; border:0; border-radius:0; margin:0; max-width:540px; min-width:270px; width:100%;">
+                  <a href="https://www.threads.com/@corum.business.psychology/" target="_blank" rel="noopener noreferrer">View @corum.business.psychology on Threads</a>
+                </blockquote>
+              </div>
+            </div>
+          </div>
+
+          <div class="identity-switch-bar">
+            <span class="eyebrow" style="margin: 0;">02 · AS PHOTOGRAPHER</span>
+            <button id="strat-switch" class="switch-link" type="button">Explore: As Photographer →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VIEW 2: AS PHOTOGRAPHER (SYMMETRIC ARCHITECTURE)
+         ================================================================ -->
+    <section id="view-photography" class="view page-shell" aria-label="As Street and Travel Photographer">
+      <div class="section">
+        <div class="container">
+          <div class="back-bar">
+            <button id="photo-back" class="back-btn" type="button">← Both Identities</button>
+          </div>
+
+          <div class="photo-hero">
+            <div class="profile-header-row">
+              <div class="profile-avatar profile-avatar--dark photo-slot">
+                <img id="photo-avatar-img" src="photos/avatar-photographer.jpg" alt="Corum Chu holding camera" />
+                <button type="button" class="swap-overlay-btn swap-overlay-btn--mini" data-swap-slot="photographerAvatar">Swap</button>
+              </div>
+              <div>
+                <span id="photo-eyebrow" class="eyebrow" style="margin-bottom: 0.35rem;">02 · AS PHOTOGRAPHER · 30+ COUNTRIES</span>
+                <div class="profile-submeta profile-submeta--dark">Corum Chu · Hong Kong</div>
+              </div>
+            </div>
+
+            <h1 id="photo-title" class="display-title">Quiet Light,
+Unscripted Humanity.</h1>
+            <p id="photo-lead" class="lead-copy"></p>
+            <a id="photo-ig-hero" class="btn-luxury btn-luxury--gold" href="#" target="_blank" rel="noopener noreferrer">
+              Instagram · @corum.photo ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHAPTER I: RECOGNIZED WORKS ONLY (IPA & LEICA LFI GALLERY) -->
+      <div class="photo-band photo-band--recognized">
+        <div class="container">
+          <div class="gallery-bar">
+            <div>
+              <span id="gallery-eyebrow" class="eyebrow">I · RECOGNIZED WORKS</span>
+              <h2 id="gallery-title" class="section-heading" style="margin-bottom: 0.4rem;">IPA Official Selection &amp; Leica LFI Gallery</h2>
+              <p id="gallery-hint" class="section-subhint"></p>
+            </div>
+            <div id="gallery-filters" class="filter-group"></div>
+          </div>
+
+          <div id="gallery-grid" class="gallery-grid"></div>
+        </div>
+      </div>
+
+      <!-- CHAPTER II: THERAPEUTIC PHOTOGRAPHY (TEXT FIRST, PAST SESSION PHOTOS BELOW) -->
+      <div class="photo-band photo-band--workshop">
+        <div class="container">
+          <div class="workshop-header-grid">
+            <div>
+              <span id="workshop-eyebrow" class="eyebrow">II · PRO BONO · FREE WORKSHOPS &amp; PHOTOWALKS</span>
+              <h2 id="workshop-title" class="section-heading" style="white-space: pre-line; margin-bottom: 1.15rem;">Therapeutic Photography</h2>
+              <blockquote id="workshop-quote" class="workshop-quote"></blockquote>
+              <p id="workshop-body" class="workshop-body"></p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; align-items: center;">
+                <a id="workshop-email" class="btn-luxury btn-luxury--gold" href="mailto:contact@corumchu.com?subject=Therapeutic%20Photography%20Workshop%20Inquiry">
+                  Email: contact@corumchu.com
+                </a>
+                <a class="btn-luxury btn-luxury--dark" href="therapeutic-photography/">
+                  Learn More About Therapeutic Photography →
+                </a>
+              </div>
+            </div>
+
+            <div class="workshop-ledger-col">
+              <div id="workshop-details" class="workshop-details"></div>
+            </div>
+          </div>
+
+          <div class="workshop-moments-block">
+            <span id="workshop-moments-label" class="eyebrow" style="margin-bottom: 1.25rem;">PAST SESSIONS</span>
+            <div id="workshop-strip" class="workshop-strip-3"></div>
+          </div>
+
+          <div class="identity-switch-bar">
+            <button id="photo-switch" class="switch-link" type="button">← Explore: As Marketer &amp; Psychologist</button>
+            <span class="eyebrow" style="margin: 0;">01 · AS MARKETER &amp; PSYCHOLOGIST</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span id="footer-copy">© 2026 Corum Chu · Hong Kong</span>
+      <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+        <a href="mailto:contact@corumchu.com">contact@corumchu.com</a>
+        <a id="footer-ai" href="llms.txt" target="_blank" rel="noopener noreferrer">AI Profile (llms.txt)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MUSEUM LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photograph viewer">
+    <button id="lb-close" class="lightbox-close" type="button">Close [ESC]</button>
+    <div class="lightbox-inner">
+      <div class="lightbox-media">
+        <img id="lb-img" src="" alt="" />
+      </div>
+      <div class="lightbox-info">
+        <span id="lb-badge" class="gallery-badge"></span>
+        <h3 id="lb-title"></h3>
+        <div id="lb-loc" class="lb-loc"></div>
+        <p id="lb-story" class="lb-story"></p>
+        <div class="lightbox-nav">
+          <button id="lb-prev" class="btn-luxury btn-luxury--dark" type="button">← Prev</button>
+          <button id="lb-next" class="btn-luxury btn-luxury--dark" type="button">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="site-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

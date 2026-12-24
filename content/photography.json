@@ -1,0 +1,96 @@
+{
+  "eyebrow": "02 · AS PHOTOGRAPHER · 30+ COUNTRIES",
+  "title": "Quiet Light,\nUnscripted Humanity.",
+  "avatarPhoto": "photos/avatar-photographer.jpg",
+  "lead": "As a child, I loved hiding at street corners to quietly watch passersby — convinced every face carried a story of its own. Years later, I grew up, the camera grew smaller, and hesitation faded. An urban wanderer across 30+ countries, I simply press the shutter to keep the stories I meet along the way.",
+  "galleryEyebrow": "I · RECOGNIZED WORKS",
+  "galleryTitle": "IPA Official Selection & Leica LFI Gallery",
+  "galleryHint": "Tap any photograph for full gallery view.",
+  "gallery": [
+    {
+      "src": "photos/ipa-urban-throne.jpg",
+      "category": "ipa",
+      "badge": "IPA Official Selection",
+      "title": "The Urban Throne",
+      "location": "Hong Kong · Street Photography",
+      "story": "A quiet monarch amid Hong Kong's bustling street market."
+    },
+    {
+      "src": "photos/ipa-quiet-bond.jpg",
+      "category": "ipa",
+      "badge": "IPA Official Selection",
+      "title": "The Quiet Bond",
+      "location": "Morocco · Street Photography",
+      "story": "From doorway shadow into sunlight — an unspoken tether between mother and child."
+    },
+    {
+      "src": "photos/ipa-threshold-of-silence.jpg",
+      "category": "ipa",
+      "badge": "IPA Official Selection",
+      "title": "Threshold of Silence",
+      "location": "Editorial / Press · Contemporary Issues",
+      "story": "Stillness against weathered vermilion wood — presence spoken without words."
+    },
+    {
+      "src": "photos/lfi-steppe-routine.jpg",
+      "category": "lfi",
+      "badge": "LFI Gallery Selection",
+      "title": "Steppe Routine",
+      "location": "Leica Fotografie International · Asia / Oceania",
+      "story": "Daily rhythm on the open steppe beneath an endless sky."
+    },
+    {
+      "src": "photos/lfi-waiting-for-the-train.jpg",
+      "category": "lfi",
+      "badge": "LFI Gallery Selection",
+      "title": "Waiting for the Train",
+      "location": "Leica Fotografie International · Beauty / Fashion",
+      "story": "A brief glance on the sunlit platform before departure."
+    },
+    {
+      "src": "photos/lfi-eyes-amidst-urban-glare.jpg",
+      "category": "lfi",
+      "badge": "LFI Gallery Selection",
+      "title": "Eyes Amidst Urban Glare",
+      "location": "Leica Fotografie International · Portrait",
+      "story": "A calm gaze holding steady amid cool urban reflections."
+    }
+  ],
+  "workshopEyebrow": "II · PRO BONO · FREE WORKSHOPS & PHOTOWALKS",
+  "workshopTitle": "Therapeutic Photography",
+  "workshopQuote": "“It is not about how beautiful a photograph is, but what it helps us see.”",
+  "workshopBody": "Trained in Therapeutic Photography at the University of Oxford, I combine psychology and photography to host free, non-judgmental workshops and guided photowalks in Hong Kong — focused on mindfulness, stress relief and self-reflection, with no photography experience required.\n\nIf your school, NGO or community group would like to organise a pro-bono session, I would be delighted to volunteer my time.",
+  "workshopDetails": [
+    {
+      "label": "BACKGROUND",
+      "value": "MA in Psychology (CUHK) · Positive Psychology Certificate (UPenn) · Therapeutic Photography (University of Oxford)"
+    },
+    {
+      "label": "SELECTED ENGAGEMENTS",
+      "value": "Hong Kong Arts Development Council (HKADC) · HKUST · St. Paul's College · Kubrick at Broadway Cinematheque"
+    },
+    {
+      "label": "FORMAT",
+      "value": "Free Workshops & Guided Photowalks (Pro Bono) · Typically 3 hours · 1–30 participants (talks / seminars available for larger groups)"
+    },
+    {
+      "label": "GEAR",
+      "value": "Smartphone or any camera welcome"
+    }
+  ],
+  "workshopMomentsLabel": "PAST SESSIONS",
+  "workshopGallery": [
+    {
+      "src": "photos/workshop-hkust.jpg",
+      "caption": "HKUST"
+    },
+    {
+      "src": "photos/workshop-hkadc.jpg",
+      "caption": "Hong Kong Arts Development Council (HKADC)"
+    },
+    {
+      "src": "photos/workshop-stpauls.jpg",
+      "caption": "St. Paul's College"
+    }
+  ]
+}

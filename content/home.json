@@ -1,0 +1,35 @@
+{
+  "name": "Corum Chu",
+  "location": "Hong Kong",
+  "email": "contact@corumchu.com",
+  "eyebrow": "HONG KONG",
+  "subhead": "One person. Two worlds.",
+  "tagline": "Two distinct sides of my life — one shaped by business, psychology and technology; the other by photography, curiosity and the art of observation.",
+  "prompt": "Explore either side of me.",
+  "identityLeft": {
+    "photo": "photos/keynote-cityu.jpg",
+    "eyebrow": "THE PROFESSIONAL SIDE",
+    "title": "Marketer &\nBusiness Psychologist",
+    "summary": "Over 20 years in marketing and digital leadership, bringing business psychology to strategy, customer experience and AI-driven growth.",
+    "highlights": "AGBA · Convoy · HKT (Tap & Go) · 3HK · SmarTone",
+    "cta": "Explore"
+  },
+  "identityRight": {
+    "photo": "photos/street-lisbon-tram.jpg",
+    "eyebrow": "THE CREATIVE SIDE",
+    "title": "Street & Travel\nPhotographer",
+    "summary": "Capturing everyday life across 30+ countries and sharing the therapeutic potential of photography through free community workshops.",
+    "highlights": "IPA Official Selection · Leica LFI Gallery Selection · Therapeutic Photography",
+    "cta": "Explore"
+  },
+  "aboutEyebrow": "ABOUT",
+  "aboutTitle": "One observer, two lenses.",
+  "aboutBody": "Corum Chu is a Hong Kong-based digital strategist and business psychologist with over 20 years of experience in marketing and digital leadership. He is a Chartered Marketer and Fellow (FCIM) of the Chartered Institute of Marketing, as well as a member of the Association for Business Psychology (ABP) in the UK. He holds an MBA from Warwick Business School and an MA in Psychology from the Chinese University of Hong Kong.\n\nAlongside his professional career, Corum is a passionate street and travel photographer whose work spans over 30 countries. His photographic work has earned Official Selection recognition at the International Photography Awards (IPA). Having pursued further studies in Therapeutic Photography at the University of Oxford, he now promotes the practice in Hong Kong through free workshops and guided photowalks.",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/corumchu",
+    "facebook": "https://www.facebook.com/corum.business.psychology",
+    "instagramBusiness": "https://www.instagram.com/corum.business.psychology/",
+    "threads": "https://www.threads.com/@corum.business.psychology/",
+    "instagramPhoto": "https://www.instagram.com/corum.photo/"
+  }
+}

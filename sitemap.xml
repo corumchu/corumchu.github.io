@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://corumchu.com/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://corumchu.com/therapeutic-photography/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://corumchu.com/therapeutic-photography/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant-HK" href="https://corumchu.com/zh/therapeutic-photography/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://corumchu.com/therapeutic-photography/" />
+  </url>
+  <url>
+    <loc>https://corumchu.com/zh/therapeutic-photography/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-HK" href="https://corumchu.com/zh/therapeutic-photography/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://corumchu.com/therapeutic-photography/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://corumchu.com/therapeutic-photography/" />
+  </url>
+  <url>
+    <loc>https://corumchu.com/llms.txt</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
