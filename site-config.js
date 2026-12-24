@@ -199,7 +199,7 @@ window.SITE_CONFIG = {
           items: [
             {
               primary: "Chartered Marketer",
-              secondary: "Chartered Institute of Marketing (UK)",
+              secondary: "Chartered Institute of Marketing (CIM), UK",
             },
             {
               primary: "Certified Fintech Professional (Management) (CPFinT(M))",
@@ -230,15 +230,15 @@ window.SITE_CONFIG = {
           layout: "two-col",
           items: [
             {
-              primary: "Chartered Institute of Marketing (UK)",
+              primary: "Chartered Institute of Marketing (CIM), UK",
               secondary: "Fellow (FCIM)",
             },
             {
-              primary: "Hong Kong Psychological Society (HKPS)",
+              primary: "Association for Business Psychology (ABP), UK",
               secondary: "Member",
             },
             {
-              primary: "Association for Business Psychology (ABP), UK",
+              primary: "Hong Kong Psychological Society (HKPS)",
               secondary: "Member",
             },
             {
