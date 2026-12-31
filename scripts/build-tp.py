@@ -143,7 +143,7 @@ def render_page(cfg: dict, lang: str) -> str:
             ),
             "hasCredential": (
                 [
-                    {"@type": "EducationalOccupationalCredential", "name": "英國牛津大學療癒攝影進修（University of Oxford）"},
+                    {"@type": "EducationalOccupationalCredential", "name": "英國牛津大學療癒攝影研修（University of Oxford）"},
                     {"@type": "EducationalOccupationalCredential", "name": "賓夕法尼亞大學正向心理學證書（University of Pennsylvania）"},
                 ]
                 if is_zh
